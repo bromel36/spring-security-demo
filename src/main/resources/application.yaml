@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: spring-security-demo
+  security:
+    user:
+      password: root
+      name: root
+logging:
+  level:
+    org.springframework.security: DEBUG
+server:
+  port: 9901
